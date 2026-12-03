@@ -7,6 +7,10 @@ import Orders from "./page/Orders";
 import Customers from "./page/Customers";
 import Sidebar from "./components/Sidebar";
 import PieChart from "./components/Charts/Pie";
+import LineChart from "./components/Charts/Line";
+import BarChart from "./components/Charts/Bar";
+import FinancialChart from "./components/Charts/Financial";
+import StackedChart from "./components/Charts/Stacked";
 
 export default function App() {
 
@@ -21,6 +25,10 @@ export default function App() {
           <Route path="/orders" element={<Orders />} />
           <Route path="/customers" element={<Customers />} />
           <Route path="/pie" element={<PieChart />} />
+          <Route path="/line" element={<LineChart />} />
+          <Route path="/bar" element={<BarChart />} />
+          <Route path="/financial" element={<FinancialChart />} />
+          <Route path="/stacked" element={<StackedChart />} />
         </Routes>
       </div>
     </div>

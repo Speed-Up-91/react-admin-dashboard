@@ -1,10 +1,11 @@
-import React, { act } from "react";
+import React from "react";
 import SettingButton from "./components/SettingButton";
 import Navbar from "./components/Navbar";
 import { Route, Routes } from "react-router-dom";
 import Home from "./page/Home";
 import Orders from "./page/Orders";
 import Customers from "./page/Customers";
+import Sidebar from "./components/Sidebar";
 
 export default function App() {
   const activMenu = true;
@@ -12,9 +13,7 @@ export default function App() {
     <div className="flex relative dark:bg-main-dark-bg">
       <SettingButton />
       {activMenu ? (
-        <div className="w-72 fixed sidebar dark:bg-secondary-dark-bg bg-white" >
-          Sidebar
-        </div>
+        <Sidebar activMenu={activMenu} />
       ) : (
         <div>Sidebar</div>
       )}

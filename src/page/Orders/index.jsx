@@ -40,10 +40,10 @@ export default function Orders() {
             }
           ] }
         ]}
-        width={500}
+        width={300}
         height={300}
       />
-        <Button variant="contained" color="secondary">sf</Button>
+        <Button variant="contained" color="secondary" className="w-full h-[300px] transition-[2s]">sf</Button>
     </Box>
   );
 }

@@ -9,7 +9,7 @@ export default function Sidebar() {
   const normalLink =
     "flex items-center gap-5 hover:bg-gray-300 pl-4 pt-3 pb-2.5 rounded-lg text-gray-700 text-md dark:text-gray-200 dark:hover:text-black hover:bg-light-gray m-2";
   return (
-    <div className="ml-3 h-screen md:overflow-hidden overflow-auto md:hover:overflow-auto pb-10 w-[250px] fixed left-0 z-[1000]">
+    <div className="ml-3 top-0 shadow h-screen md:overflow-hidden overflow-auto md:hover:overflow-auto pb-10 w-[250px] fixed left-0 z-[1000]">
         <>
           <div className="flex relative justify-content-between items-center">
             <Link to="/">
